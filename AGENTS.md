@@ -289,7 +289,6 @@ The architecture supports testing at multiple levels:
 
 Key test utilities:
 - `webmock` for stubbing HTTP requests
-- `sinatra` for lightweight mock API servers
 - `simplecov` for coverage tracking
 
 ## Configuration
