@@ -1,5 +1,5 @@
 require "simplecov"
-SimpleCov.use_merging true
+SimpleCov.merging true
 SimpleCov.start "rails" do
   enable_coverage :branch
 end
