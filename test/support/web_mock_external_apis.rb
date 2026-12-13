@@ -1,8 +1,6 @@
 require "test_helper"
 require "webmock/minitest"
 require "support/retrieve/musicbrainz"
-require "support/retrieve"
-require "support/web_mock_music_brainz"
 
 module WebMockExternalApis
   def self.setup

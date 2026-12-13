@@ -78,6 +78,5 @@ group :test do
   gem "minitest-mock"
   gem "selenium-webdriver"
   gem "simplecov", require: false
-  gem "sinatra", "~> 4.1", require: false
   gem "webmock", "~> 5.1"
 end
